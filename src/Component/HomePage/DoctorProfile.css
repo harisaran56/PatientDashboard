@@ -1,0 +1,562 @@
+/* Modern Doctor Profile Styles - Isolated */
+.modern-doctor-profile {
+  max-width: 375px;
+  margin: 0 auto;
+  background: #ffffff;
+  min-height: 100vh;
+  overflow-x: visible;
+  position: relative;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+/* Status Bar Override for Doctor Profile */
+.modern-doctor-profile .status-bar {
+  background: white;
+  color: #333 !important;
+  padding: 6px 20px;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.modern-doctor-profile .status-bar .status-text {
+  color: #333 !important;
+}
+
+.modern-doctor-profile .status-bar .dot {
+  background: #333 !important;
+}
+
+/* Reset any conflicting styles */
+.modern-doctor-profile * {
+  box-sizing: border-box;
+}
+
+.modern-doctor-profile .doctor-profile,
+.modern-doctor-profile .doctor-image,
+.modern-doctor-profile .heart-btn {
+  all: unset;
+}
+
+.modern-doctor-profile .modern-profile-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 1rem;
+  background: white;
+  position: relative;
+  z-index: 10;
+  border-bottom: 1px solid #f0f0f0;
+  min-height: 60px;
+}
+
+
+
+.modern-doctor-profile .modern-back-btn {
+  background: #051758;
+  border: 2px solid #051758;
+  color: white !important;
+  padding: 10px;
+  cursor: pointer;
+  border-radius: 8px;
+  transition: all 0.2s ease;
+  display: flex !important;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  box-shadow: 0 3px 10px rgba(5, 23, 88, 0.3);
+  position: static;
+  z-index: 1000;
+  flex-shrink: 0;
+}
+
+.modern-doctor-profile .modern-back-btn:hover {
+  background: #ffffff;
+  border: 2px solid #051758;
+  transform: scale(1.05);
+  box-shadow: 0 4px 12px rgba(5, 23, 88, 0.4);
+}
+
+.modern-doctor-profile .modern-back-btn:hover svg {
+  color: #051758 !important;
+  stroke: #051758 !important;
+}
+
+.modern-doctor-profile .modern-back-btn:active {
+  transform: scale(0.95);
+  background: #041247;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.modern-doctor-profile .modern-back-btn svg {
+  width: 22px !important;
+  height: 22px !important;
+  stroke-width: 2.5 !important;
+  color: white !important;
+  stroke: white !important;
+  fill: none !important;
+}
+
+
+
+.modern-doctor-profile .modern-header-title {
+  font-size: 1.125rem;
+  font-weight: 700;
+  color: #051758;
+  margin: 0;
+  flex: 1;
+  text-align: center;
+}
+
+/* Additional specificity for back button visibility */
+.modern-doctor-profile .modern-profile-header .modern-back-btn {
+  visibility: visible !important;
+  opacity: 1 !important;
+  pointer-events: auto !important;
+}
+
+.modern-doctor-profile .profile-content-container {
+  padding: 1.5rem 1.5rem 120px 1.5rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.modern-doctor-profile .doctor-profile-card {
+  background: white;
+  border-radius: 24px;
+  padding: 2rem;
+  width: 100%;
+  max-width: 340px;
+  box-shadow: 
+    0 20px 25px -5px rgba(0, 0, 0, 0.1),
+    0 10px 10px -5px rgba(0, 0, 0, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(10px);
+  overflow: visible;
+}
+
+.modern-doctor-profile .doctor-image-section {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 1.5rem;
+  overflow: visible;
+}
+
+.modern-doctor-profile .image-container {
+  position: relative;
+  display: inline-block;
+  margin: 0 auto;
+  padding: 16px;
+}
+
+.modern-doctor-profile .profile-doctor-image {
+  width: 120px;
+  height: 120px;
+  border-radius: 16px;
+  object-fit: cover;
+  display: block;
+  margin-bottom: 1.5rem;
+}
+
+.modern-doctor-profile .modern-heart-btn {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  width: 36px;
+  height: 36px;
+  border: 2px solid #ef4444;
+  background: rgba(255, 255, 255, 0.95);
+  cursor: pointer;
+  display: flex !important;
+  align-items: center;
+  justify-content: center;
+  z-index: 999 !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+  border-radius: 50%;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+  transition: all 0.2s ease;
+}
+
+.modern-doctor-profile .modern-heart-btn:hover {
+  transform: scale(1.1);
+  background: rgba(255, 255, 255, 1);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.modern-doctor-profile .modern-heart-btn:active {
+  transform: scale(0.95);
+}
+
+.modern-doctor-profile .modern-heart-btn.liked {
+  background: #fef2f2;
+  border: 2px solid #ef4444;
+  animation: heartPulse 0.6s ease-in-out;
+}
+
+.modern-doctor-profile .modern-heart-icon {
+  width: 24px !important;
+  height: 24px !important;
+  display: block !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+  transition: all 0.2s ease;
+  color: #ef4444 !important;
+  position: relative;
+}
+
+.modern-doctor-profile .modern-heart-btn.liked .modern-heart-icon,
+.modern-doctor-profile .modern-heart-icon.filled {
+  color: #ef4444 !important;
+}
+
+/* Fallback heart icon if SVG doesn't load */
+.modern-doctor-profile .modern-heart-icon::after {
+  content: "♥" !important;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 24px;
+  height: 24px;
+  font-size: 18px;
+  color: #ef4444 !important;
+  display: flex !important;
+  align-items: center;
+  justify-content: center;
+  z-index: 10 !important;
+  font-weight: bold;
+  text-shadow: 0 1px 2px rgba(0,0,0,0.1);
+}
+
+.modern-doctor-profile .modern-heart-btn.liked .modern-heart-icon::after {
+  content: "♥" !important;
+  color: #ef4444 !important;
+  font-size: 18px;
+}
+
+/* Override any conflicting heart-icon styles for modern profile */
+.modern-doctor-profile .modern-heart-icon::before {
+  display: none !important;
+}
+
+.modern-doctor-profile .modern-heart-icon svg {
+  display: none !important;
+}
+
+.modern-doctor-profile .modern-heart-btn.liked .modern-heart-icon svg,
+.modern-doctor-profile .modern-heart-icon.filled svg {
+  display: none !important;
+}
+
+/* Simple Heart Button */
+.modern-doctor-profile .simple-heart-btn {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  width: 32px;
+  height: 32px;
+  background: rgba(255, 255, 255, 0.9);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  font-size: 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+  transition: all 0.2s ease;
+  z-index: 100;
+}
+
+.modern-doctor-profile .simple-heart-btn:hover {
+  transform: scale(1.1);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.modern-doctor-profile .simple-heart-btn.liked {
+  background: rgba(255, 240, 240, 0.95);
+  animation: heartPulse 0.6s ease-in-out;
+}
+
+/* Proper heart button styling */
+
+@keyframes heartPulse {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.2);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+.modern-doctor-profile .doctor-profile-info {
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+.modern-doctor-profile .profile-doctor-name {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #051758;
+  margin: 0 0 0.25rem 0;
+}
+
+.modern-doctor-profile .profile-doctor-specialty {
+  font-size: 1rem;
+  color: #6b7280;
+  margin: 0 0 0.25rem 0;
+  font-weight: 500;
+}
+
+.modern-doctor-profile .profile-doctor-hospital {
+  font-size: 0.875rem;
+  color: #9ca3af;
+  margin: 0 0 1rem 0;
+}
+
+.modern-doctor-profile .profile-rating-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.modern-doctor-profile .rating-stars {
+  display: flex;
+  gap: 2px;
+}
+
+.modern-doctor-profile .rating-star {
+  color: #fbbf24;
+}
+
+.modern-doctor-profile .profile-rating-text {
+  font-size: 0.875rem;
+  color: #6b7280;
+  font-weight: 500;
+}
+
+.modern-doctor-profile .fee-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  background: #f0f9ff;
+  padding: 0.75rem 1rem;
+  border-radius: 12px;
+  border: 1px solid #e0f2fe;
+}
+
+.modern-doctor-profile .fee-label {
+  font-size: 0.875rem;
+  color: #0369a1;
+  font-weight: 500;
+}
+
+.modern-doctor-profile .fee-amount {
+  font-size: 1rem;
+  color: #0c4a6e;
+  font-weight: 700;
+}
+
+.modern-doctor-profile .profile-statistics {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.modern-doctor-profile .stat-card {
+  text-align: center;
+  padding: 1rem;
+  background: linear-gradient(135deg, #f8fafc 0%, #f1f5f9 100%);
+  border-radius: 16px;
+  border: 1px solid #e2e8f0;
+  transition: all 0.2s ease;
+}
+
+.modern-doctor-profile .stat-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+}
+
+.modern-doctor-profile .stat-number {
+  display: block;
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #051758;
+  margin-bottom: 0.25rem;
+}
+
+.modern-doctor-profile .stat-label {
+  font-size: 0.75rem;
+  color: #6b7280;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.modern-doctor-profile .profile-about-section {
+  margin-bottom: 2rem;
+}
+
+.modern-doctor-profile .profile-about-title {
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: #051758;
+  margin: 0 0 0.75rem 0;
+  text-align: center;
+}
+
+.modern-doctor-profile .about-content {
+  background: #f8fafc;
+  padding: 1.25rem;
+  border-radius: 12px;
+  border: 1px solid #e2e8f0;
+}
+
+.modern-doctor-profile .profile-about-text {
+  font-size: 0.875rem;
+  line-height: 1.7;
+  color: #4b5563;
+  margin: 0;
+  text-align: justify;
+  text-justify: inter-word;
+  word-spacing: 0.1em;
+  hyphens: auto;
+}
+
+.modern-doctor-profile .profile-read-more {
+  color: #051758;
+  font-weight: 600;
+  cursor: pointer;
+  text-decoration: underline;
+  transition: color 0.2s ease;
+}
+
+.modern-doctor-profile .profile-read-more:hover {
+  color: #1e40af;
+}
+
+.modern-doctor-profile .modern-book-btn {
+  width: 100%;
+  background: linear-gradient(135deg, #051758 0%, #1e40af 100%);
+  color: white;
+  border: none;
+  border-radius: 16px;
+  padding: 1.25rem 1.5rem;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  box-shadow: 0 4px 15px rgba(5, 23, 88, 0.3);
+  margin-top: 1.5rem;
+  margin-bottom: 1rem;
+  min-height: 56px;
+  text-align: center;
+  white-space: nowrap;
+}
+
+.modern-doctor-profile .modern-book-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(5, 23, 88, 0.4);
+}
+
+.modern-doctor-profile .modern-book-btn:active {
+  transform: translateY(0);
+}
+
+.modern-doctor-profile .modern-bottom-nav {
+  position: fixed;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100%;
+  max-width: 375px;
+  height: 80px;
+  background: white;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  box-shadow: 0 -4px 16px rgba(0, 0, 0, 0.1);
+  z-index: 1000;
+  border-top: 1px solid #e2e8f0;
+}
+
+.modern-doctor-profile .modern-bottom-nav .nav-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.25rem;
+  cursor: pointer;
+  padding: 0.5rem;
+  border-radius: 12px;
+  transition: all 0.2s ease;
+  min-width: 60px;
+}
+
+.modern-doctor-profile .modern-bottom-nav .nav-item:hover {
+  background: rgba(5, 23, 88, 0.05);
+}
+
+.modern-doctor-profile .modern-bottom-nav .nav-icon {
+  color: #6b7280;
+  transition: color 0.2s ease;
+}
+
+.modern-doctor-profile .modern-bottom-nav .nav-item:hover .nav-icon {
+  color: #051758;
+}
+
+.modern-doctor-profile .modern-bottom-nav .nav-label {
+  font-size: 0.75rem;
+  color: #6b7280;
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+
+.modern-doctor-profile .modern-bottom-nav .nav-item:hover .nav-label {
+  color: #051758;
+}
+
+/* Responsive Design for Modern Profile - Isolated */
+@media (max-width: 360px) {
+  .modern-doctor-profile .profile-content-container {
+    padding: 1rem 1rem 140px 1rem;
+  }
+  
+  .modern-doctor-profile .doctor-profile-card {
+    padding: 1.5rem;
+  }
+  
+  .modern-doctor-profile .profile-doctor-image {
+    width: 100px;
+    height: 100px;
+  }
+  
+  .modern-doctor-profile .profile-statistics {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0.75rem;
+  }
+  
+  .modern-doctor-profile .stat-card {
+    padding: 0.75rem;
+  }
+  
+  .modern-doctor-profile .modern-book-btn {
+    padding: 1rem 1.25rem;
+    font-size: 1rem;
+    min-height: 52px;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+  }
+}

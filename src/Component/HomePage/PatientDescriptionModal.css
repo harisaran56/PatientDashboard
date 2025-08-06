@@ -1,0 +1,211 @@
+/* Modal Styles */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+  margin: 0;
+  padding: 0;
+}
+
+.modal-content {
+  background-color: #f0f2f5;
+  width: 90%;
+  max-width: 400px;
+  height: 95vh;
+  border-radius: 20px;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+
+.status-bar-modal {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 15px;
+  color: #333;
+  font-size: 13px;
+  font-weight: 600;
+  background-color: #f0f2f5;
+}
+
+.time-modal {
+  font-weight: 700;
+}
+
+.signal-icons-modal {
+  display: flex;
+  gap: 3px;
+}
+
+.signal-icon-modal,
+.wifi-icon-modal,
+.battery-icon-modal {
+  width: 14px;
+  height: 14px;
+  background-color: #333;
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M2 12h20M12 2v20'/%3E%3C/svg%3E")
+    no-repeat center / contain;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M2 12h20M12 2v20'/%3E%3C/svg%3E")
+    no-repeat center / contain;
+}
+
+.header-modal {
+  display: flex;
+  align-items: center;
+  padding: 15px 20px;
+  background-color: #f0f2f5;
+  border-bottom: 1px solid #eee;
+  flex-shrink: 0;
+}
+
+.back-icon-modal {
+  width: 24px;
+  height: 24px;
+  color: #333;
+  cursor: pointer;
+  margin-right: 15px;
+}
+
+.header-title-modal {
+  font-size: 18px;
+  font-weight: bold;
+  color: #333;
+  flex-grow: 1;
+  text-align: center;
+  margin-right: 39px;
+}
+
+.modal-body {
+  flex-grow: 1;
+  padding: 20px;
+  background-color: #e6e6fa;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  overflow-y: auto;
+}
+
+.description-section {
+  background-color: white;
+  border-radius: 15px;
+  padding: 15px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.description-title {
+  font-size: 16px;
+  font-weight: 600;
+  color: #555;
+  margin-bottom: 10px;
+}
+
+.comment-textarea {
+  width: 100%;
+  min-height: 120px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 10px;
+  font-size: 14px;
+  resize: vertical;
+  font-family: sans-serif;
+  box-sizing: border-box;
+}
+
+.comment-textarea::placeholder {
+  color: #aaa;
+}
+
+.attachment-section {
+  text-align: center;
+  margin-top: 10px;
+}
+
+.attach-link {
+  color: #3e69fe;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-block;
+  margin-bottom: 5px;
+}
+
+.file-input {
+  display: none;
+}
+
+.attachment-info {
+  font-size: 12px;
+  color: #777;
+  margin-top: 5px;
+}
+
+.attached-file-name {
+  font-size: 13px;
+  color: #3e69fe;
+  margin-top: 10px;
+  font-weight: 500;
+}
+
+.proceed-button {
+  width: 100%;
+  padding: 15px 20px;
+  background-color: #051758;
+  color: white;
+  border: none;
+  border-radius: 15px;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease-in-out, transform 0.2s ease-in-out,
+    box-shadow 0.3s ease-in-out;
+  box-shadow: 0 4px 12px rgba(62, 105, 254, 0.4);
+  margin-top: auto;
+}
+
+.proceed-button:hover {
+  background-color: #2a58e0;
+  transform: translateY(-2px);
+}
+
+.bottom-nav-modal {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 10px 0;
+  background-color: white;
+  border-top: 1px solid #eee;
+  flex-shrink: 0;
+}
+
+.nav-item-modal {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+  color: #888;
+  font-size: 10px;
+  cursor: pointer;
+  transition: color 0.2s ease-in-out;
+}
+
+.nav-item-modal.active {
+  color: #3e69fe;
+}
+
+.nav-icon-modal {
+  width: 24px;
+  height: 24px;
+}

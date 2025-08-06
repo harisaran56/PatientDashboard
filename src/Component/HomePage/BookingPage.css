@@ -1,0 +1,268 @@
+/* My Booking Page Styles - FIXED */
+.my-booking-container {
+  font-family: sans-serif;
+  background-color: #f0f2f5;
+  min-height: 100vh;
+  max-width: 375px;
+  margin: 0 auto;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+}
+
+.status-bar-booking {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 15px;
+  color: #333;
+  font-size: 13px;
+  font-weight: 600;
+  background-color: #f0f2f5;
+  position: relative;
+  z-index: 10;
+}
+
+.time-booking {
+  font-weight: 700;
+}
+
+.signal-icons-booking {
+  display: flex;
+  gap: 3px;
+}
+
+.signal-icon-booking,
+.wifi-icon-booking,
+.battery-icon-booking {
+  width: 14px;
+  height: 14px;
+  background-color: #333;
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M2 12h20M12 2v20'/%3E%3C/svg%3E")
+      no-repeat center / contain;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M2 12h20M12 2v20'/%3E%3C/svg%3E")
+      no-repeat center / contain;
+}
+
+.signal-icon-booking {
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 20h9M3 10h9M12 4h9M3 16h9M3 4h9'/%3E%3C/svg%3E")
+      no-repeat center / contain;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 20h9M3 10h9M12 4h9M3 16h9M3 4h9'/%3E%3C/svg%3E")
+      no-repeat center / contain;
+}
+
+.wifi-icon-booking {
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.55a11 11 0 0 1 14.08 0M1.42 9a16 16 0 0 1 21.16 0M8.53 16.11a6 6 0 0 1 6.95 0M12 20h.01'/%3E%3C/svg%3E")
+      no-repeat center / contain;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.55a11 11 0 0 1 14.08 0M1.42 9a16 16 0 0 1 21.16 0M8.53 16.11a6 6 0 0 1 6.95 0M12 20h.01'/%3E%3C/svg%3E")
+      no-repeat center / contain;
+}
+
+.battery-icon-booking {
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect width='18' height='12' x='3' y='6' rx='2' ry='2'/%3E%3Cpath d='M23 13v-2'/%3E%3C/svg%3E")
+      no-repeat center / contain;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect width='18' height='12' x='3' y='6' rx='2' ry='2'/%3E%3Cpath d='M23 13v-2'/%3E%3C/svg%3E")
+      no-repeat center / contain;
+}
+
+.header-booking {
+  width: 100%;
+  height: 140px;
+  padding: 20px;
+  background-color: #051758;
+  color: white;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  position: relative;
+  border-bottom-left-radius: 30px;
+  border-bottom-right-radius: 30px;
+  box-shadow: 0 4px 15px rgba(5, 23, 88, 0.3);
+}
+
+.back-icon-booking {
+  position: absolute;
+  left: 20px;
+  top: 20px;
+  width: 24px;
+  height: 24px;
+  color: white;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.back-icon-booking:hover {
+  transform: scale(1.1);
+}
+
+.header-title-booking {
+  font-size: 20px;
+  font-weight: bold;
+  margin-top: 0;
+  text-align: center;
+}
+
+.doctor-profile-booking-section {
+  position: relative;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: -70px;
+  z-index: 5;
+  padding: 0 20px;
+}
+
+.doctor-image-circle-container {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  overflow: hidden;
+  background-color: white;
+  padding: 4px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.doctor-image-booking {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 50%;
+}
+
+.doctor-info-booking-card {
+  background-color: #051758;
+  color: white;
+  width: 100%;
+  max-width: 335px;
+  border-radius: 20px;
+  padding: 25px;
+  text-align: center;
+  box-shadow: 0 8px 25px rgba(5, 23, 88, 0.3);
+  margin-top: -10px;
+  position: relative;
+  z-index: 3;
+}
+
+.doctor-name-booking {
+  font-size: 24px;
+  font-weight: bold;
+  margin: 0 0 8px 0;
+  color: white;
+}
+
+.doctor-specialty-booking {
+  font-size: 16px;
+  margin: 0 0 4px 0;
+  opacity: 0.9;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.doctor-hospital-booking {
+  font-size: 14px;
+  opacity: 0.8;
+  margin: 0 0 25px 0;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.appointment-details-booking {
+  width: 100%;
+  text-align: left;
+  margin-bottom: 20px;
+}
+
+.detail-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+  font-size: 16px;
+}
+
+.detail-row:last-child {
+  margin-bottom: 0;
+}
+
+.detail-label {
+  font-weight: 500;
+  opacity: 0.9;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.detail-value {
+  font-weight: bold;
+  color: white;
+}
+
+.fee-section {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  background-color: rgba(255, 255, 255, 0.15);
+  border-radius: 12px;
+  padding: 15px 25px;
+  margin-top: 15px;
+  font-size: 18px;
+  font-weight: bold;
+  color: white;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.fee-icon {
+  font-size: 20px;
+}
+
+.fee-text {
+  font-size: 18px;
+}
+
+.confirm-pay-button {
+  width: 100%;
+  max-width: 335px;
+  padding: 16px 20px;
+  background-color: #051758;
+  color: white;
+  border: none;
+  border-radius: 15px;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 6px 20px rgba(5, 23, 88, 0.4);
+  margin: 30px auto 40px;
+  display: block;
+}
+
+.confirm-pay-button:hover {
+  background-color: #041247;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(5, 23, 88, 0.5);
+}
+
+.confirm-pay-button:active {
+  transform: translateY(0);
+}
+
+/* Responsive Design */
+@media (max-width: 375px) {
+  .my-booking-container {
+    max-width: 100%;
+  }
+
+  .doctor-info-booking-card {
+    max-width: 100%;
+    margin: -10px 10px 0;
+  }
+
+  .confirm-pay-button {
+    max-width: calc(100% - 40px);
+    margin: 30px 20px 40px;
+  }
+}

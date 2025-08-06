@@ -1,0 +1,866 @@
+/* Appointments Page Styles */
+.mobile-container {
+  width: 100%;
+  height: 100vh;
+  max-width: 375px;
+  margin: 0 auto;
+  background-color: #f5f5f5;
+  position: relative;
+  overflow-y: auto;
+  overflow-x: hidden;
+  display: flex;
+  flex-direction: column;
+  z-index: 1;
+}
+
+/* Safe area handling for notched devices */
+@supports (padding-top: env(safe-area-inset-top)) {
+  .mobile-container {
+    padding-top: env(safe-area-inset-top);
+    padding-bottom: env(safe-area-inset-bottom);
+  }
+
+  .mobile-container .status-bar {
+    padding-top: 0;
+  }
+
+  .mobile-container .bottom-nav {
+    padding-bottom: env(safe-area-inset-bottom);
+  }
+}
+
+/* Status Bar */
+.mobile-container .status-bar {
+  height: clamp(44px, 12vw, 54px);
+  padding: 0 clamp(16px, 4vw, 24px);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #f5f5f5;
+  flex-shrink: 0;
+  color: #333;
+  font-size: clamp(13px, 3.5vw, 16px);
+  font-weight: 600;
+}
+
+.mobile-container .time {
+  font-weight: 600;
+  font-size: clamp(13px, 3.5vw, 16px);
+  color: #333;
+}
+
+.mobile-container .status-icons {
+  display: flex;
+  gap: clamp(4px, 1.2vw, 8px);
+}
+
+.mobile-container .signal-icon,
+.mobile-container .wifi-icon,
+.mobile-container .battery-icon {
+  width: clamp(16px, 4.5vw, 20px);
+  height: clamp(16px, 4.5vw, 20px);
+  background-color: #333;
+  opacity: 0.8;
+  border-radius: 2px;
+}
+
+/* Header */
+.mobile-container .header {
+  position: relative;
+  padding: 8px 16px;
+  flex-shrink: 0;
+  background-color: #051758;
+  width: 100%;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* Back Button */
+.mobile-container .back-btn {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 8px;
+  width: 40px;
+  height: 40px;
+  touch-action: manipulation;
+  color: white;
+  transition: all 0.2s ease;
+  border-radius: 50%;
+}
+
+.mobile-container .back-btn:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+  transform: scale(1.05);
+}
+
+.mobile-container .back-btn:active {
+  transform: scale(0.95);
+  background-color: rgba(255, 255, 255, 0.2);
+}
+
+.mobile-container .back-icon {
+  color: white;
+  stroke-width: 2;
+}
+
+.mobile-container .header-content {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  padding: 0 16px;
+  position: relative;
+}
+
+.mobile-container .back-button {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 8px;
+  width: 40px;
+  height: 40px;
+  touch-action: manipulation;
+  color: white;
+  transition: all 0.2s ease;
+}
+
+.mobile-container .back-button svg {
+  width: 24px;
+  height: 24px;
+  stroke: white;
+}
+
+.mobile-container .notification-button {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 8px;
+  width: 40px;
+  height: 40px;
+  touch-action: manipulation;
+  color: white;
+  transition: all 0.2s ease;
+}
+
+.mobile-container .notification-button svg {
+  width: 24px;
+  height: 24px;
+  stroke: white;
+}
+
+.mobile-container .notification-badge {
+  position: absolute;
+  top: -4px;
+  right: -4px;
+  background-color: #ff4757;
+  color: white;
+  border-radius: 50%;
+  width: 18px;
+  height: 18px;
+  font-size: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  border: 2px solid #ffffff;
+  box-shadow: 0 2px 4px rgba(255, 71, 87, 0.3);
+}
+
+.mobile-container .notification-button:hover {
+  background: #f8f8f8;
+  transform: translateY(-50%) scale(1.05);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+.mobile-container .notification-button:active {
+  background: #f0f0f0;
+  transform: translateY(-50%) scale(0.95);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.mobile-container .notification-button svg {
+  width: 20px;
+  height: 20px;
+  display: block;
+  margin: 0;
+  color: #051758;
+}
+
+.mobile-container .back-button:hover {
+  background: #f8f8f8;
+  transform: translateY(-50%) scale(1.05);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+.mobile-container .back-button:active {
+  background: #f0f0f0;
+  transform: translateY(-50%) scale(0.95);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+/* Ensure back button icon is properly centered and sized */
+.mobile-container .back-button svg {
+  width: 20px;
+  height: 20px;
+  display: block;
+  margin: 0;
+}
+
+.mobile-container .back-button svg {
+  width: 24px;
+  height: 24px;
+  stroke-width: 2.5;
+}
+
+.mobile-container .title {
+  color: #ffffff;
+  font-size: 18px;
+  font-weight: 500;
+  margin: 0;
+  flex: 1;
+  padding: 0 16px;
+  text-align: left;
+  white-space: nowrap;
+}
+
+.mobile-container .home-header .title {
+  padding-left: 8px;
+  margin-left: 8px;
+}
+
+.mobile-container .home-header {
+  padding-left: 8px;
+}
+
+/* Tabs */
+.mobile-container .tabs {
+  display: flex;
+  padding: clamp(6px, 2vw, 12px) clamp(16px, 4vw, 24px);
+  gap: clamp(6px, 2vw, 12px);
+  margin-bottom: clamp(12px, 3vw, 20px);
+  flex-shrink: 0;
+  position: relative;
+}
+
+.mobile-container .tab {
+  flex: 1;
+  padding: clamp(10px, 3vw, 16px);
+  border: none;
+  border-radius: clamp(20px, 5vw, 28px);
+  background-color: #fff;
+  font-size: clamp(12px, 3.2vw, 16px);
+  font-weight: 600;
+  color: #666;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  cursor: pointer;
+  transition: all 0.2s ease;
+  position: relative;
+  overflow: hidden;
+  touch-action: manipulation;
+  min-height: 44px;
+}
+
+.mobile-container .tab.active {
+  background-color: #051758;
+  color: white;
+  box-shadow: 0 4px 12px rgba(5, 23, 88, 0.3);
+}
+
+/* Action Buttons */
+.mobile-container .action-buttons {
+  display: flex;
+  padding: 0 clamp(16px, 4vw, 24px);
+  gap: clamp(8px, 2vw, 12px);
+  margin-bottom: clamp(16px, 4vw, 24px);
+  flex-shrink: 0;
+}
+
+.mobile-container .action-button {
+  flex: 1;
+  height: clamp(48px, 12vw, 56px);
+  border: none;
+  border-radius: clamp(12px, 3vw, 16px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  touch-action: manipulation;
+  min-height: 44px;
+  background-color: #051758;
+  color: white;
+  font-size: clamp(14px, 3.5vw, 16px);
+  box-shadow: 0 4px 12px rgba(5, 23, 88, 0.2);
+  position: relative;
+  overflow: hidden;
+}
+
+/* Active filter button styles */
+.mobile-container .action-button.active {
+  background-color: #1a2b7a;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(5, 23, 88, 0.3);
+}
+
+.mobile-container .action-button.active::after {
+  content: "";
+  position: absolute;
+  bottom: 6px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 30%;
+  height: 3px;
+  background-color: #ffffff;
+  border-radius: 2px;
+}
+
+.mobile-container .action-button.active {
+  background-color: #1a2b7a;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(5, 23, 88, 0.3);
+}
+
+.mobile-container .action-button:active {
+  transform: scale(0.98);
+}
+
+.mobile-container .action-button .action-label {
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+@media (max-width: 360px) {
+  .mobile-container .action-button .action-label {
+    display: none;
+  }
+}
+
+/* Appointments List */
+.mobile-container .appointments-list {
+  padding: 0 clamp(16px, 4vw, 24px);
+  display: flex;
+  flex-direction: column;
+  gap: clamp(16px, 4vw, 20px);
+  margin-bottom: clamp(80px, 20vw, 100px);
+  flex: 1;
+  overflow-y: auto;
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.mobile-container .appointment-card {
+  background: linear-gradient(135deg, #051758 0%, #1a2b7a 100%);
+  border-radius: clamp(16px, 4vw, 20px);
+  padding: clamp(16px, 4vw, 22px);
+  display: flex;
+  align-items: flex-start;
+  color: white;
+  position: relative;
+  box-shadow: 0 6px 16px rgba(5, 23, 88, 0.2);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  min-height: clamp(100px, 25vw, 120px);
+}
+
+.mobile-container .appointment-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(5, 23, 88, 0.3);
+}
+
+/* Tab-specific appointment card styles */
+.mobile-container .appointment-card.completed {
+  background: linear-gradient(135deg, #28a745 0%, #34ce57 100%);
+}
+
+.mobile-container .appointment-card.history {
+  background: linear-gradient(135deg, #6c757d 0%, #868e96 100%);
+}
+
+/* Appointment header with status */
+.mobile-container .appointment-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: clamp(6px, 2vw, 10px);
+  width: 100%;
+}
+
+.mobile-container .status-badge {
+  font-size: clamp(10px, 2.5vw, 12px);
+  padding: clamp(4px, 1vw, 6px) clamp(8px, 2vw, 12px);
+  border-radius: clamp(12px, 3vw, 16px);
+  color: white;
+  font-weight: 700;
+  text-transform: capitalize;
+  letter-spacing: 0.5px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+  white-space: nowrap;
+  margin-left: 8px; /* Added spacing between name and status */
+}
+
+.mobile-container .status-badge.confirmed {
+  background-color: #28a745;
+}
+
+.mobile-container .status-badge.completed {
+  background-color: #17a2b8;
+}
+
+.mobile-container .status-badge.pending {
+  background-color: #ffc107;
+  color: #000;
+  margin-left: 12px; /* Extra spacing for pending status */
+}
+
+.mobile-container .status-badge.cancelled {
+  background-color: #dc3545;
+}
+
+.mobile-container .doctor-image {
+  width: clamp(50px, 13vw, 64px);
+  height: clamp(50px, 13vw, 64px);
+  border-radius: 50%;
+  overflow: hidden;
+  background-color: transparent;
+  margin-right: clamp(14px, 3.5vw, 20px);
+  flex-shrink: 0;
+  border: 2px solid rgba(255, 255, 255, 0.2);
+}
+
+.mobile-container .doctor-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.mobile-container .appointment-details {
+  flex: 1;
+  min-width: 0;
+  padding-right: clamp(80px, 20vw, 100px);
+}
+
+/* Doctor name styling */
+.mobile-container .appointment-card .doctor-name {
+  font-size: clamp(16px, 4.2vw, 20px);
+  font-weight: 700;
+  margin-bottom: clamp(4px, 1vw, 6px);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  color: white !important;
+  display: flex;
+  align-items: center;
+}
+
+.mobile-container .appointment-type {
+  font-size: clamp(13px, 3.2vw, 16px);
+  font-weight: 500;
+  opacity: 0.9;
+  margin-bottom: clamp(2px, 1vw, 4px);
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.mobile-container .appointment-date,
+.mobile-container .appointment-time {
+  font-size: clamp(13px, 3.2vw, 16px);
+  opacity: 0.9;
+  margin: clamp(1px, 0.5vw, 2px) 0;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.mobile-container .appointment-location {
+  font-size: clamp(12px, 3vw, 15px);
+  opacity: 0.8;
+  margin-top: clamp(2px, 1vw, 6px);
+}
+
+.mobile-container .appointment-notes {
+  font-size: clamp(12px, 3vw, 15px);
+  opacity: 0.8;
+  margin-top: clamp(6px, 2vw, 10px);
+  font-style: italic;
+  line-height: 1.3;
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+  padding-top: clamp(6px, 2vw, 10px);
+}
+
+/* Rating stars */
+.mobile-container .rating {
+  display: flex;
+  gap: clamp(1px, 0.5vw, 3px);
+  margin-top: clamp(4px, 1.5vw, 8px);
+}
+
+.mobile-container .star.filled {
+  color: #ffd700;
+}
+
+/* Card Actions */
+.mobile-container .card-actions {
+  position: absolute;
+  right: clamp(16px, 4vw, 20px);
+  top: clamp(16px, 4vw, 20px);
+  display: flex;
+  flex-direction: column;
+  gap: clamp(8px, 2vw, 12px);
+  align-items: center;
+}
+
+.mobile-container .card-action-button {
+  background: transparent !important;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 50%;
+  width: clamp(32px, 8vw, 40px);
+  height: clamp(32px, 8vw, 40px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  touch-action: manipulation;
+  min-height: 44px;
+  min-width: 44px;
+  color: white;
+  font-size: clamp(14px, 3.5vw, 18px);
+  backdrop-filter: blur(10px);
+}
+
+.mobile-container .card-action-button:active {
+  transform: scale(0.95);
+  background: rgba(255, 255, 255, 0.1) !important;
+}
+
+.mobile-container .reschedule-button {
+  display: none !important;
+}
+
+.mobile-container .view-details-button {
+  display: none !important;
+}
+
+.mobile-container .view-details {
+  background: transparent !important;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 50%;
+  cursor: pointer;
+  color: rgba(255, 255, 255, 0.8);
+  touch-action: manipulation;
+  position: static !important;
+  font-size: clamp(16px, 4vw, 20px);
+  font-weight: bold;
+  padding: 0;
+  width: clamp(32px, 8vw, 40px);
+  height: clamp(32px, 8vw, 40px);
+  min-width: 44px;
+  min-height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s ease;
+  backdrop-filter: blur(10px);
+}
+
+.mobile-container .view-details:active {
+  transform: scale(0.95);
+  background: rgba(255, 255, 255, 0.1) !important;
+  color: white;
+}
+
+/* Empty state */
+.mobile-container .empty-state {
+  text-align: center;
+  padding: clamp(40px, 10vw, 60px) clamp(16px, 4vw, 24px);
+  color: #666;
+}
+
+.mobile-container .empty-icon {
+  font-size: clamp(48px, 12vw, 64px);
+  margin-bottom: clamp(16px, 4vw, 24px);
+}
+
+.mobile-container .empty-icon::before {
+  content: "📅";
+  display: block;
+  line-height: 1;
+}
+
+.mobile-container .empty-state h3 {
+  font-size: clamp(18px, 4.5vw, 22px);
+  margin-bottom: clamp(8px, 2vw, 12px);
+  color: #333;
+  font-weight: 600;
+}
+
+.mobile-container .empty-state p {
+  font-size: clamp(14px, 3.5vw, 16px);
+  line-height: 1.5;
+  color: #666;
+}
+
+/* Bottom Navigation */
+.mobile-container .bottom-nav {
+  position: fixed;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100%;
+  max-width: 375px;
+  height: clamp(70px, 18vw, 85px);
+  background-color: white;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  box-shadow: 0 -4px 16px rgba(0, 0, 0, 0.1);
+  z-index: 1000;
+  border-top: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.mobile-container .nav-button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: clamp(8px, 2vw, 12px);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+  touch-action: manipulation;
+  min-height: 44px;
+  min-width: 44px;
+  color: #999;
+  font-size: clamp(22px, 5.5vw, 26px);
+  transition: color 0.2s ease;
+}
+
+.mobile-container .nav-button.active {
+  color: #051758;
+}
+
+.mobile-container .nav-indicator {
+  position: absolute;
+  bottom: clamp(4px, 1vw, 8px);
+  left: 50%;
+  transform: translateX(-50%);
+  width: clamp(60px, 15vw, 80px);
+  height: 4px;
+  background-color: #051758;
+  border-radius: 2px;
+}
+
+/* Responsive Design - Small screens */
+@media screen and (max-width: 360px) {
+  .mobile-container .appointment-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+  }
+
+  .mobile-container .status-badge {
+    align-self: flex-start;
+    margin-left: 0;
+  }
+
+  .mobile-container .card-actions {
+    position: absolute;
+    right: 12px;
+    top: 12px;
+    flex-direction: column;
+    gap: 6px;
+  }
+
+  .mobile-container .card-action-button,
+  .mobile-container .view-details {
+    width: 32px;
+    height: 32px;
+    min-width: 32px;
+    min-height: 32px;
+  }
+
+  .mobile-container .doctor-image {
+    width: 45px;
+    height: 45px;
+    margin-right: 12px;
+  }
+
+  .mobile-container .tabs {
+    gap: 6px;
+  }
+
+  .mobile-container .tab {
+    padding: 10px 8px;
+    font-size: 12px;
+  }
+
+  .mobile-container .action-buttons {
+    gap: 6px;
+  }
+}
+
+/* Large screens optimization */
+@media screen and (min-width: 480px) {
+  .mobile-container {
+    max-width: 480px;
+    margin: 0 auto;
+    box-shadow: 0 0 24px rgba(0, 0, 0, 0.1);
+  }
+
+  .mobile-container .bottom-nav {
+    max-width: 480px;
+  }
+}
+
+/* Landscape orientation adjustments */
+@media screen and (orientation: landscape) and (max-height: 500px) {
+  .mobile-container .status-bar {
+    height: 35px;
+  }
+
+  .mobile-container .header {
+    padding: 10px 16px;
+  }
+
+  .mobile-container .tabs {
+    padding: 6px 16px;
+    margin-bottom: 10px;
+  }
+
+  .mobile-container .tab {
+    padding: 8px 10px;
+  }
+
+  .mobile-container .action-buttons {
+    margin-bottom: 10px;
+  }
+
+  .mobile-container .appointment-card {
+    padding: 12px;
+    min-height: 70px;
+  }
+
+  .mobile-container .appointments-list {
+    gap: 10px;
+    margin-bottom: 65px;
+  }
+
+  .mobile-container .bottom-nav {
+    height: 55px;
+  }
+
+  .mobile-container .empty-state {
+    padding: 25px 16px;
+  }
+
+  .mobile-container .empty-icon {
+    font-size: 40px;
+    margin-bottom: 12px;
+  }
+}
+
+/* Dark mode support */
+@media (prefers-color-scheme: dark) {
+  .mobile-container {
+    background-color: #1a1a1a;
+  }
+
+  .mobile-container .status-bar {
+    background-color: #1a1a1a;
+  }
+
+  .mobile-container .time {
+    color: #ffffff;
+  }
+
+  .mobile-container .signal-icon,
+  .mobile-container .wifi-icon,
+  .mobile-container .battery-icon {
+    background-color: #ffffff;
+  }
+
+  .mobile-container .tab {
+    background-color: #2a2a2a;
+    color: #ffffff;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+  }
+
+  .mobile-container .bottom-nav {
+    background-color: #2a2a2a;
+    box-shadow: 0 -4px 16px rgba(0, 0, 0, 0.3);
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+  }
+
+  .mobile-container .empty-state {
+    color: #cccccc;
+  }
+
+  .mobile-container .empty-state h3 {
+    color: #ffffff;
+  }
+}
+
+/* Accessibility improvements */
+@media (prefers-reduced-motion: reduce) {
+  .mobile-container * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+
+  .mobile-container .fadeIn {
+    animation: none;
+  }
+}
+
+/* Focus states for better accessibility */
+.mobile-container .tab:focus,
+.mobile-container .action-button:focus,
+.mobile-container .nav-button:focus,
+.mobile-container .card-action-button:focus,
+.mobile-container .view-details:focus {
+  outline: 2px solid #051758;
+  outline-offset: 2px;
+}
+
+/* Improved touch targets for small screens */
+@media (pointer: coarse) {
+  .mobile-container .tab,
+  .mobile-container .action-button,
+  .mobile-container .nav-button,
+  .mobile-container .card-action-button,
+  .mobile-container .view-details {
+    min-height: 44px;
+    min-width: 44px;
+  }
+}
+
+/* Performance optimizations */
+.mobile-container .appointment-card,
+.mobile-container .tab {
+  contain: layout style paint;
+}
+
+/* Smooth scrolling */
+.mobile-container .appointments-list {
+  scroll-behavior: smooth;
+  -webkit-overflow-scrolling: touch;
+}
